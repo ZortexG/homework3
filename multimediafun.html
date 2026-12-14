@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fun with Multimedia!</title>
+
+<style>
+    .footernav {
+        text-align: center;
+    }
+
+    p, h2, h3 {
+        margin: 10px;
+        line-height: 1.5em;
+    }
+
+    li {
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+</style>
+
+</head>
+
+<body>
+<h1 style="text-align:center;">Fun with Multimedia!</h1>
+<h2 style="text-align:center;">Sight, Sound, &amp; Motion in Action</h2>
+
+<h3>SIGHT</h3>
+<p>This section demonstrates how to link to two different web pages that contain <b>images</b> and <b>text</b>. Students often struggle with resizing images&mdash;they tend to enlarge all images to match the largest one. Instead, all images should be resized to match the smallest one.</p>
+<p>Use your <b>favorite image editing program</b> to resize the images properly within your web pages. There is a <b>1MB file size limit</b> for photos residing on the web server.</p>
+
+<ol>
+  <li>Web Pages
+    <ul>
+      <li><a href="tokyo.html">Tokyo, Japan</a></li>
+      <li><a href="goldenretrievers.html">Golden Retrievers</a></li>
+    </ul>
+  </li>
+</ol>
+
+<h3>SOUND</h3>
+<p>This section demonstrates the implementation of <b>sound</b> into a web page. The HTML5 <code>audio</code> tag will be explored. Please visit the <a href="https://caniuse.com" target="_blank" title="Visit the Can I use website for information about web browser support for HTML5 tags">Can I use</a> website for information regarding HTML5 and browser support. There is a <b>1MB file size limit</b> for audio files residing on the web server.</p>
+
+<ol start="2">
+  <li>Audio Files
+    <ul>
+      <li>wav (HTML5 audio tag)
+        <ul>
+          <li style="list-style-type:none;">
+            <audio controls>
+              <source src="audio/light_applause.wav" type="audio/wav">
+              <!-- IE support -->
+              <source src="https://itwpresources.macombserver.net/itwp1000/sounds/light_applause.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+          </li>
+        </ul>
+      </li>
+      <li>ogg (HTML5 audio tag)
+        <ul>
+          <li style="list-style-type:none;">
+            <audio controls>
+              <source src="audio/horse.ogg" type="audio/ogg">
+              <!-- IE support -->
+              <source src="https://itwpresources.macombserver.net/itwp1000/sounds/horse.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+          </li>
+        </ul>
+      </li>
+      <li>mp3 (HTML5 audio tag)
+        <ul>
+          <li style="list-style-type:none;">
+            <audio src="https://itwpresources.macombserver.net/itwp1000/sounds/podcast.mp3" controls>Sorry, your browser does not support the audio element.</audio>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ol>
+
+<h3>MOTION</h3>
+<p>This section demonstrates the use of commonly supported <b>video</b> formats available for use within a web page. The HTML5 <code>video</code> and the <code>iframe</code> tag that YouTube uses to embed a YouTube video within a web page will be used within this section. Please visit the <a href="https://caniuse.com" target="_blank" title="Visit the Can I use website for information about web browser support for HTML5 tags">Can I use</a> website for information regarding HTML5 and browser support.</p>
+
+<ol start="3">
+  <li>Video Files
+    <ul>
+      <li>Video (HTML5 video tag)
+        <ul>
+          <li style="list-style: none;">
+            <video controls width="512" height="288">
+              <source src="https://itwpresources.macombserver.net/itwp1000/video/space.mp4" type="video/mp4">
+              <source src="https://itwpresources.macombserver.net/itwp1000/video/streetview.webm" type="video/webm">
+              Your browser does not support the video element.
+            </video>
+          </li>
+        </ul>
+      </li>
+      <li>Video (YouTube iframe tag)
+        <ul>
+          <li style="list-style: none;"><iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" style="border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ol>
+
+<p class="footernav">
+
+  <a href="https://validator.w3.org/nu/?doc=http://tirthos328.macombserver.net/itwp1000/homework3/multimediafun.html" title="HTML5 Validation">HTML5 Validation</a> | <a href="../home.htm">Course Homepage</a>
+</p>
+</body>
+</html>
